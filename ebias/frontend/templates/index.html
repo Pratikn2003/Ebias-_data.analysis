@@ -1,0 +1,27 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<meta name="csrf-token" content="{{ csrf_token() }}">
+<title>EBIAS - Business Intelligence</title>
+<link rel="stylesheet" href="/static/css/style.css">
+<script src="https://cdn.plot.ly/plotly-2.35.2.min.js"></script>
+</head>
+<body>
+<aside>
+  <h1>EBIAS</h1>
+  <nav id="nav"></nav>
+</aside>
+<main>
+  <header id="filters">
+    <label>From <input type="date" id="from"></label>
+    <label>To <input type="date" id="to"></label>
+    <label>Branch <select id="branch"><option value="">All branches</option></select></label>
+    <button id="refresh">Refresh</button>
+  </header>
+  <div id="banner"></div>
+  <section id="view"></section>
+</main>
+<script src="/static/js/app.js"></script>
+</body>
+</html>

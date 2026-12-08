@@ -1,0 +1,4 @@
+branch_id,branch_name,city,state,region,opened_date
+BR01,Kolkata Central,Kolkata,West Bengal,East,2018-04-01
+BR02,Mumbai West,Mumbai,Maharashtra,West,2019-09-15
+ONLINE,Online Store,,,National,2020-01-01

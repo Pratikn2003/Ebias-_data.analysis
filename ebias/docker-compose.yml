@@ -1,0 +1,8 @@
+services:
+  web:
+    build: .
+    ports: ["5000:5000"]
+    env_file: [.env]
+    volumes:
+      - ./data:/srv/ebias/data      # CSV files stay editable on your machine
+      - ./instance:/srv/ebias/instance  # SQLite account database persists between runs
